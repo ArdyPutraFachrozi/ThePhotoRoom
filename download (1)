@@ -1,0 +1,14 @@
+/config/local.php
+/config/brevo.php
+/storage/photos/*
+!/storage/photos/.gitkeep
+.env
+.env.*
+*.log
+*.sql
+*.zip
+*.bak
+*.pem
+*.key
+.DS_Store
+Thumbs.db
